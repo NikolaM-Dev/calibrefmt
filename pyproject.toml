@@ -1,0 +1,7 @@
+[project]
+name = "calibrefmt"
+version = "0.1.0"
+description = "Normalize timestamps and normalize quotes in Calibre export files."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
